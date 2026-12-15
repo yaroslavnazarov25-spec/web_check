@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo">GadgetHub</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div id="user-controls" hidden>
+      <span id="username"></span>
+      <button id="logout">Logout</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section id="login-section">
+    <h2>Login</h2>
+
+    <form id="login-form">
+      <div>
+        <label for="login">Login:</label>
+        <input
+                type="text"
+                id="login"
+                name="login"
+                required
+        >
+      </div>
+
+      <div>
+        <label for="password">Password:</label>
+        <input
+                type="password"
+                id="password"
+                name="password"
+                required
+        >
+      </div>
+
+      <button type="submit">Sign in</button>
+      <p id="login-error"></p>
+    </form>
+  </section>
+
+  <section id="catalog-section" hidden>
+
+    <div class="catalog-header">
+      <h1>Our Products</h1>
+      <p id="status">Loading products...</p>
+    </div>
+
+    <div id="products" class="products">
+    </div>
+
+    <div id="pagination" class="pagination">
+      <button id="prev-btn" disabled>Previous</button>
+      <button id="next-btn">Next</button>
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 GadgetHub. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

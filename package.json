@@ -1,0 +1,15 @@
+{
+  "name": "gadgethub-api-gateway",
+  "version": "1.0.0",
+  "description": "GadgetHub catalog with JWT authentication and API gateway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fastify/static": "^8.2.0",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1"
+  }
+}
